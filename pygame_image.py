@@ -24,7 +24,7 @@ def main():
         kk_y=0
         key_lst = pg.key.get_pressed()
         if key_lst[pg.K_RIGHT]:
-            kk_x+=1
+            kk_x+=2
         if key_lst[pg.K_LEFT]:
             kk_x-=1
         if key_lst[pg.K_UP]:
